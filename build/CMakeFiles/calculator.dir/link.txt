@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/calculator.dir/src/main.cpp.o CMakeFiles/calculator.dir/src/add.cpp.o CMakeFiles/calculator.dir/src/sub.cpp.o -o calculator 
